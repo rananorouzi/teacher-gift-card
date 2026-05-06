@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#003580"/>
+
+  <!-- Cake base (bottom tier) -->
+  <rect x="10" y="38" width="44" height="16" rx="4" fill="#f8fafc"/>
+  <!-- Cake base frosting stripe -->
+  <rect x="10" y="38" width="44" height="5" rx="2" fill="#d4af37"/>
+
+  <!-- Cake top tier -->
+  <rect x="18" y="24" width="28" height="15" rx="3" fill="#f8fafc"/>
+  <!-- Cake top tier frosting stripe -->
+  <rect x="18" y="24" width="28" height="4.5" rx="2" fill="#d4af37"/>
+
+  <!-- Candles (3) -->
+  <!-- Left candle -->
+  <rect x="24" y="16" width="4" height="9" rx="2" fill="#d4af37"/>
+  <!-- Middle candle -->
+  <rect x="30" y="14" width="4" height="11" rx="2" fill="#d4af37"/>
+  <!-- Right candle -->
+  <rect x="36" y="16" width="4" height="9" rx="2" fill="#d4af37"/>
+
+  <!-- Flames -->
+  <!-- Left flame -->
+  <ellipse cx="26" cy="14.5" rx="2" ry="3" fill="#FFD700"/>
+  <ellipse cx="26" cy="13.5" rx="1" ry="1.8" fill="#FFF4A0"/>
+  <!-- Middle flame (slightly bigger) -->
+  <ellipse cx="32" cy="12.5" rx="2.2" ry="3.2" fill="#FFD700"/>
+  <ellipse cx="32" cy="11.2" rx="1.1" ry="2" fill="#FFF4A0"/>
+  <!-- Right flame -->
+  <ellipse cx="38" cy="14.5" rx="2" ry="3" fill="#FFD700"/>
+  <ellipse cx="38" cy="13.5" rx="1" ry="1.8" fill="#FFF4A0"/>
+
+  <!-- Decorative dots on bottom tier -->
+  <circle cx="18" cy="48" r="2" fill="#d4af37"/>
+  <circle cx="26" cy="48" r="2" fill="#003580"/>
+  <circle cx="34" cy="48" r="2" fill="#d4af37"/>
+  <circle cx="42" cy="48" r="2" fill="#003580"/>
+
+  <!-- Decorative dots on top tier -->
+  <circle cx="25" cy="32" r="1.5" fill="#d4af37"/>
+  <circle cx="32" cy="32" r="1.5" fill="#003580"/>
+  <circle cx="39" cy="32" r="1.5" fill="#d4af37"/>
+</svg>
