@@ -11,7 +11,7 @@ export function HeroSection() {
       <p className="mb-3 font-body text-xs font-semibold uppercase tracking-[0.35em] text-gold/90">
         Oppilailta opettajalle — synttärimuisto 🎂
       </p>
-      <h1 className="font-display text-5xl font-semibold tracking-tight sm:text-6xl md:text-7xl">
+      <h1 className="font-display text-5xl font-semibold leading-[1.5] tracking-tight sm:text-6xl sm:leading-[1.2] md:text-7xl md:leading-[1.15]">
         <span className="bg-gradient-to-r from-snow via-snow to-gold/90 bg-clip-text text-transparent">
           Hyvää syntymäpäivää, Ági!
         </span>{" "}
