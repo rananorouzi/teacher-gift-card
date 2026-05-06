@@ -12,7 +12,7 @@ type MessageWallProps = {
 
 export function MessageWall({ messages, loading, error, onRefresh }: MessageWallProps) {
   return (
-    <div className="lg:col-span-3">
+    <div className="flex h-full min-h-0 flex-col lg:col-span-3">
       <div className="mb-4 flex items-end justify-between gap-3">
         <h2 className="font-display text-2xl text-snow sm:text-3xl">Viestiseinä</h2>
         <button
@@ -33,7 +33,7 @@ export function MessageWall({ messages, loading, error, onRefresh }: MessageWall
         </p>
       )}
 
-      <div className="glass-panel max-h-[560px] overflow-y-auto p-4 sm:p-5">
+      <div className="custom-scrollbar glass-panel min-h-[320px] overflow-y-auto p-4 sm:p-5 lg:h-full lg:min-h-0 lg:max-h-none">
         {loading ? (
           <p className="font-body text-snow/70">Ladataan viestejä…</p>
         ) : messages.length === 0 ? (

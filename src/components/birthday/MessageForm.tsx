@@ -68,7 +68,11 @@ export function MessageForm({ onPosted, fetchFn }: MessageFormProps) {
   return (
     <div className="lg:col-span-2">
       <h2 className="mb-4 font-display text-2xl text-snow sm:text-3xl">Heitä viesti</h2>
-      <form onSubmit={onSubmit} className="glass-panel space-y-4 p-5 sm:p-6" aria-label="Uusi viesti">
+      <form
+        onSubmit={onSubmit}
+        className="glass-panel space-y-4 p-5 sm:p-6"
+        aria-label="Uusi viesti"
+      >
         <div>
           <label htmlFor="name" className="block font-body text-sm font-medium text-snow/90">
             Nimi (tai lempinimi)

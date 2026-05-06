@@ -16,7 +16,7 @@ export function BirthdayPage() {
     <PageShell>
       <HeroSection />
       <StatsSection stats={stats} />
-      <section className="grid gap-10 lg:grid-cols-5">
+      <section className="grid gap-10 lg:grid-cols-5 lg:items-stretch">
         <MessageWall messages={messages} loading={loading} error={error} onRefresh={refresh} />
         <MessageForm onPosted={refresh} />
       </section>
